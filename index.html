@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIRDE Institute | AI, Robotics & Digital Education</title>
+  <meta name="description" content="AIRDE Institute - Institute of Artificial Intelligence, Robotics and Digital Education." />
+  <meta name="theme-color" content="#0a2463" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/logo-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="AIRDE Institute">
+        <img src="assets/logo-horizontal.png" alt="AIRDE Institute logo" loading="eager" />
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open menu">☰</button>
+      <div class="nav-links">
+        <a href="#about" data-i18n="nav.about">Giới thiệu</a>
+        <a href="#fields" data-i18n="nav.fields">Lĩnh vực</a>
+        <a href="#courses" data-i18n="nav.courses">Đào tạo</a>
+        <a href="#solutions" data-i18n="nav.solutions">Giải pháp</a>
+        <a href="#event" data-i18n="nav.event">Khai trương</a>
+        <a class="nav-cta" href="#contact" data-i18n="nav.contact">Liên hệ</a>
+        <select id="languageSwitcher" class="lang-select" aria-label="Select language">
+          <option value="vi">VI</option>
+          <option value="en">EN</option>
+          <option value="zh">中文</option>
+          <option value="ko">한국어</option>
+        </select>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-pad">
+      <div class="hero-bg"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="eyebrow">AIRDE Institute</span>
+          <h1 data-i18n="hero.title">Viện Trí tuệ Nhân tạo, Robotics và Giáo dục Số</h1>
+          <p class="hero-subtitle" data-i18n="hero.slogan">Nghiên cứu công nghệ – Đào tạo số – Ươm mầm sáng tạo – Kết nối tương lai.</p>
+          <p class="hero-desc" data-i18n="hero.desc">Đơn vị định hướng nghiên cứu, đào tạo, tư vấn, chuyển giao và ứng dụng công nghệ trong AI, Robotics, IoT/AIoT, STEM, giáo dục số và chuyển đổi số.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#courses" data-i18n="hero.btnCourses">Khám phá chương trình</a>
+            <a class="btn secondary" href="#event" data-i18n="hero.btnEvent">Tham dự Open Day</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>AI</strong><span data-i18n="hero.stat1">Ứng dụng giáo dục</span></div>
+            <div><strong>Robotics</strong><span data-i18n="hero.stat2">Thực hành sáng tạo</span></div>
+            <div><strong>STEM</strong><span data-i18n="hero.stat3">Học qua dự án</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal delay-1">
+          <div class="orb orb-green"></div>
+          <div class="orb orb-blue"></div>
+          <img src="assets/logo-icon.png" alt="AIRDE icon" loading="eager" />
+          <div class="floating-card card-ai">AI Lab</div>
+          <div class="floating-card card-robot">Robotics</div>
+          <div class="floating-card card-stem">STEM</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad about" id="about">
+      <div class="container split">
+        <div class="section-title reveal">
+          <span class="eyebrow" data-i18n="about.eyebrow">Về AIRDE</span>
+          <h2 data-i18n="about.title">Cầu nối giữa nghiên cứu khoa học, đào tạo thực tiễn và chuyển giao công nghệ</h2>
+        </div>
+        <div class="about-text reveal delay-1">
+          <p data-i18n="about.p1">Viện hướng đến việc phổ biến các công nghệ mới như trí tuệ nhân tạo, robotics, IoT, giáo dục số và STEM vào giáo dục, đào tạo, quản lý và đời sống.</p>
+          <p data-i18n="about.p2">Mục tiêu là nâng cao năng lực số, năng lực đổi mới sáng tạo và khả năng tiếp cận công nghệ cho học sinh, sinh viên, giáo viên, doanh nghiệp và cộng đồng.</p>
+        </div>
+      </div>
+      <div class="container values-grid">
+        <article class="value-card reveal"><span>01</span><h3 data-i18n="values.v1Title">Nghiên cứu ứng dụng</h3><p data-i18n="values.v1Desc">Phát triển các mô hình AI, Robotics, IoT/AIoT, phần mềm và nền tảng số phục vụ giáo dục và thực tiễn.</p></article>
+        <article class="value-card reveal delay-1"><span>02</span><h3 data-i18n="values.v2Title">Đào tạo thực hành</h3><p data-i18n="values.v2Desc">Thiết kế khóa học ngắn hạn theo lộ trình, học qua dự án, sản phẩm và trải nghiệm công nghệ.</p></article>
+        <article class="value-card reveal delay-2"><span>03</span><h3 data-i18n="values.v3Title">Chuyển giao công nghệ</h3><p data-i18n="values.v3Desc">Tư vấn, thử nghiệm, triển khai và vận hành các giải pháp AI, Robotics, IoT, giáo dục số, camera AI và LMS.</p></article>
+      </div>
+    </section>
+
+    <section class="section-pad fields" id="fields">
+      <div class="container centered reveal">
+        <span class="eyebrow" data-i18n="fields.eyebrow">Lĩnh vực hoạt động</span>
+        <h2 data-i18n="fields.title">Các mảng chuyên môn trọng tâm</h2>
+        <p class="section-lead" data-i18n="fields.lead">Tập trung vào hệ sinh thái công nghệ – giáo dục – đổi mới sáng tạo cho nhiều nhóm người học và tổ chức.</p>
+      </div>
+      <div class="container field-grid">
+        <article class="field-card reveal"><i>🤖</i><h3 data-i18n="fields.aiTitle">Trí tuệ nhân tạo</h3><p data-i18n="fields.aiDesc">Machine Learning, Deep Learning, Chatbot, Data Analytics, AI hỗ trợ học tập và giảng dạy.</p></article>
+        <article class="field-card reveal"><i>👁️</i><h3 data-i18n="fields.cvTitle">Computer Vision</h3><p data-i18n="fields.cvDesc">Xử lý ảnh, nhận diện hành vi, camera AI, giám sát an toàn học đường và phân tích hình ảnh.</p></article>
+        <article class="field-card reveal"><i>🦾</i><h3 data-i18n="fields.robotTitle">Robotics</h3><p data-i18n="fields.robotDesc">Robot giáo dục, robot dịch vụ, robot tự hành, lập trình robot và mô hình thực hành STEM.</p></article>
+        <article class="field-card reveal"><i>🌐</i><h3 data-i18n="fields.iotTitle">IoT / AIoT / Edge AI</h3><p data-i18n="fields.iotDesc">Hệ thống nhúng thông minh, cảm biến, giám sát môi trường và các giải pháp kết nối thông minh.</p></article>
+        <article class="field-card reveal"><i>📚</i><h3 data-i18n="fields.eduTitle">Giáo dục số</h3><p data-i18n="fields.eduDesc">Học liệu số, LMS/e-learning, video bài giảng, giáo trình điện tử và nền tảng học tập số.</p></article>
+        <article class="field-card reveal"><i>🚀</i><h3 data-i18n="fields.innoTitle">Đổi mới sáng tạo</h3><p data-i18n="fields.innoDesc">Hỗ trợ đề tài khoa học kỹ thuật, poster, slide, prototype, khởi nghiệp và cuộc thi STEM/Robotics.</p></article>
+      </div>
+    </section>
+
+    <section class="section-pad courses" id="courses">
+      <div class="container section-title-row reveal">
+        <div>
+          <span class="eyebrow" data-i18n="courses.eyebrow">Chương trình đào tạo</span>
+          <h2 data-i18n="courses.title">Lộ trình học theo độ tuổi và mục tiêu</h2>
+        </div>
+        <a class="text-link" href="#contact" data-i18n="courses.consult">Tư vấn lộ trình →</a>
+      </div>
+      <div class="container course-grid">
+        <article class="course-card reveal"><div class="tag" data-i18n="courses.c1Tag">Chuẩn bị vào lớp 1</div><h3 data-i18n="courses.c1Title">Hành trang học tập</h3><p data-i18n="courses.c1Desc">Kỹ năng học tập, rèn chữ, tư duy logic, giao tiếp, tự tin và nề nếp học đường.</p><a href="#contact" data-i18n="courses.trial">Đăng ký học thử</a></article>
+        <article class="course-card featured reveal delay-1"><div class="tag" data-i18n="courses.c2Tag">Tiểu học</div><h3 data-i18n="courses.c2Title">STEM & Robotics Junior</h3><p data-i18n="courses.c2Desc">Lắp ráp mô hình, Scratch, robot đơn giản, mini project và tư duy kỹ thuật cơ bản.</p><a href="#contact" data-i18n="courses.trial">Đăng ký học thử</a></article>
+        <article class="course-card reveal delay-2"><div class="tag" data-i18n="courses.c3Tag">THCS</div><h3 data-i18n="courses.c3Title">AI & Robotics Foundation</h3><p data-i18n="courses.c3Desc">AI nhập môn, Python cơ bản, IoT đơn giản, Robotics và sản phẩm demo cuối khóa.</p><a href="#contact" data-i18n="courses.trial">Đăng ký học thử</a></article>
+        <article class="course-card reveal"><div class="tag" data-i18n="courses.c4Tag">THPT</div><h3 data-i18n="courses.c4Title">AI Innovation Lab</h3><p data-i18n="courses.c4Desc">Python ứng dụng, Computer Vision, Chatbot, IoT/AIoT và hướng dẫn đề tài nghiên cứu.</p><a href="#contact" data-i18n="courses.trial">Đăng ký học thử</a></article>
+      </div>
+    </section>
+
+    <section class="section-pad solutions" id="solutions">
+      <div class="container split reverse">
+        <div class="solution-panel reveal">
+          <img src="assets/brand-system.png" alt="AIRDE brand system" loading="lazy" />
+        </div>
+        <div class="solution-content reveal delay-1">
+          <span class="eyebrow" data-i18n="solutions.eyebrow">Giải pháp & chuyển giao</span>
+          <h2 data-i18n="solutions.title">Thiết kế giải pháp công nghệ cho trường học, trung tâm và doanh nghiệp</h2>
+          <ul class="check-list">
+            <li data-i18n="solutions.item1">Camera AI, điểm danh thông minh, giám sát an toàn học đường.</li>
+            <li data-i18n="solutions.item2">Chatbot tư vấn tuyển sinh và hỗ trợ học tập.</li>
+            <li data-i18n="solutions.item3">Phòng STEM/Robotics, phòng học thông minh, LMS/e-learning.</li>
+            <li data-i18n="solutions.item4">Phần mềm quản lý đào tạo, tạo đề, chấm bài, phân tích năng lực học sinh.</li>
+          </ul>
+          <a class="btn primary" href="#contact" data-i18n="solutions.btn">Trao đổi nhu cầu</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad event" id="event">
+      <div class="container event-card reveal">
+        <div>
+          <span class="eyebrow light">AI & Robotics Open Day 2026</span>
+          <h2 data-i18n="event.title">Lễ ra mắt Viện – Trải nghiệm công nghệ tương lai</h2>
+          <p data-i18n="event.desc">Ngày hội trải nghiệm AI, Robotics, STEM, mini workshop và tư vấn lộ trình học công nghệ theo độ tuổi.</p>
+        </div>
+        <div class="event-info">
+          <div><strong>01.08.2026</strong><span data-i18n="event.date">Ngày khai trương</span></div>
+          <div><strong>AI • Robotics • STEM</strong><span data-i18n="event.exp">Trải nghiệm trực tiếp</span></div>
+          <div><strong data-i18n="event.offerTitle">Ưu đãi khai trương</strong><span data-i18n="event.offerDesc">Cho học viên đăng ký sớm</span></div>
+        </div>
+        <a class="btn light-btn" href="#contact" data-i18n="event.btn">Đăng ký tham dự</a>
+      </div>
+    </section>
+
+    <section class="section-pad contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <span class="eyebrow" data-i18n="contact.eyebrow">Liên hệ</span>
+          <h2 data-i18n="contact.title">Sẵn sàng xây dựng lộ trình công nghệ cho học sinh và tổ chức của bạn?</h2>
+          <p data-i18n="contact.desc">Để lại thông tin để được tư vấn lớp học, workshop, hợp tác đào tạo, chuyển giao công nghệ hoặc tham dự ngày khai trương.</p>
+          <div class="contact-items">
+            <p><strong>Email:</strong> info@airde.edu.vn</p>
+            <p><strong>Website:</strong> www.airde.edu.vn</p>
+            <p><strong data-i18n="contact.addressLabel">Địa chỉ:</strong> <span data-i18n="contact.addressValue">Sẽ cập nhật</span></p>
+          </div>
+        </div>
+        <form class="contact-form reveal delay-1" id="contactForm">
+          <label><span data-i18n="form.name">Họ và tên</span><input type="text" data-i18n-placeholder="form.namePh" placeholder="Nhập họ và tên" /></label>
+          <label><span data-i18n="form.phone">Số điện thoại</span><input type="tel" data-i18n-placeholder="form.phonePh" placeholder="Nhập số điện thoại" /></label>
+          <label><span data-i18n="form.need">Nhu cầu</span><select>
+            <option data-i18n="form.o1">Tư vấn khóa học</option>
+            <option data-i18n="form.o2">Đăng ký Open Day</option>
+            <option data-i18n="form.o3">Hợp tác trường học/doanh nghiệp</option>
+            <option data-i18n="form.o4">Chuyển giao giải pháp công nghệ</option>
+          </select></label>
+          <label><span data-i18n="form.message">Nội dung</span><textarea data-i18n-placeholder="form.messagePh" placeholder="Thông tin cần tư vấn"></textarea></label>
+          <button type="button" class="btn primary full" data-i18n="form.submit">Gửi thông tin</button>
+          <small data-i18n="form.note">Form demo giao diện. Khi triển khai thật có thể kết nối Google Form, CRM hoặc email.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><img src="assets/logo-horizontal.png" alt="AIRDE Institute" loading="lazy" /><p>AI for Education, Robotics for the Future</p></div>
+      <div><h4>Menu</h4><a href="#about" data-i18n="nav.about">Giới thiệu</a><a href="#fields" data-i18n="nav.fields">Lĩnh vực</a><a href="#courses" data-i18n="nav.courses">Đào tạo</a></div>
+      <div><h4 data-i18n="footer.services">Dịch vụ</h4><a href="#solutions" data-i18n="footer.tech">Chuyển giao công nghệ</a><a href="#event">Open Day</a><a href="#contact" data-i18n="nav.contact">Liên hệ</a></div>
+    </div>
+    <div class="copyright">© 2026 AIRDE Institute. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
